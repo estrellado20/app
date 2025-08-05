@@ -1,0 +1,1 @@
+// No es necesario escribirlo manualmente, VitePWA lo genera automáticamente
